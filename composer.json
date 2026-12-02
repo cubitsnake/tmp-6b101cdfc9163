@@ -1,0 +1,25 @@
+{
+    "name": "app/php-mvc",
+    "description": "Minimal PHP MVC skeleton",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        },
+        "files": [
+            "app/helpers.php"
+        ]
+    },
+    "scripts": {
+        "serve": [
+            "Composer\\Config::disableProcessTimeout",
+            "php -S localhost:8000 -t public"
+        ]
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
